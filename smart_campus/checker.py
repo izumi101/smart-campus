@@ -35,7 +35,8 @@ class RoomChecker:
         if not isinstance(duration_min, int):                   # AC6
             return Result(False, "Duration must be a whole number of minutes.")
         if duration_min <= 0 or duration_min > MAX_DURATION_MIN:  # AC2
-            return Result(False, "Invalid duration.")
+            return Result(False, f"Duration must be between 1 and {MAX_DURATION_MIN} "
+                                 f"minutes (you requested {duration_min}).")
         if room in self._blocked:                               # AC4
             return Result(False, f"Room {room} is blocked.")
         end = start + timedelta(minutes=duration_min)

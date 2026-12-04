@@ -1,0 +1,15 @@
+.F......
+======================================================================
+FAIL: test_ac2_121_minutes_has_actionable_message (test_checker.AcceptanceTests.test_ac2_121_minutes_has_actionable_message)
+Regression test for Issue #2 (feedback for duration > 120).
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/smart-campus/tests/test_checker.py", line 31, in test_ac2_121_minutes_has_actionable_message
+    self.assertIn("between 1 and 120", r.message)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'between 1 and 120' not found in 'Invalid duration.'
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+FAILED (failures=1)
