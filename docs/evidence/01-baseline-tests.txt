@@ -1,0 +1,12 @@
+test_ac1_past_start_rejected (test_checker.AcceptanceTests.test_ac1_past_start_rejected) ... ok
+test_ac2_duration_boundaries (test_checker.AcceptanceTests.test_ac2_duration_boundaries) ... ok
+test_ac3_adjacent_intervals_available (test_checker.AcceptanceTests.test_ac3_adjacent_intervals_available) ... ok
+test_ac3_overlap_unavailable (test_checker.AcceptanceTests.test_ac3_overlap_unavailable) ... ok
+test_ac4_blocked_room_unavailable (test_checker.AcceptanceTests.test_ac4_blocked_room_unavailable) ... ok
+test_ac5_bookings_unchanged (test_checker.AcceptanceTests.test_ac5_bookings_unchanged) ... ok
+test_ac6_non_integer_duration_feedback (test_checker.AcceptanceTests.test_ac6_non_integer_duration_feedback) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
