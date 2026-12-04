@@ -23,6 +23,14 @@ class AcceptanceTests(unittest.TestCase):
         self.assertTrue(c.check("C303", T10, 120).available)
         self.assertFalse(c.check("C303", T10, 121).available)
 
+    def test_ac2_121_minutes_has_actionable_message(self):
+        """Regression test for Issue #2 (feedback for duration > 120)."""
+        c, _ = make()
+        r = c.check("C303", T10, 121)
+        self.assertFalse(r.available)
+        self.assertIn("between 1 and 120", r.message)
+        self.assertIn("121", r.message)
+
     def test_ac3_overlap_unavailable(self):
         c, _ = make()
         self.assertFalse(c.check("A101", T10 + timedelta(minutes=30), 30).available)

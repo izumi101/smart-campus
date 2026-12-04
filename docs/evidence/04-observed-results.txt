@@ -1,0 +1,13 @@
+0 min                 | False | Duration must be between 1 and 120 minutes (you requested 0).
+1 min                 | True  | Room C303 is available.
+120 min               | True  | Room C303 is available.
+121 min               | False | Duration must be between 1 and 120 minutes (you requested 121).
+-5 min                | False | Duration must be between 1 and 120 minutes (you requested -5).
+overlap               | False | Room A101 is already booked at that time.
+adjacent after        | True  | Room A101 is available.
+adjacent before       | True  | Room A101 is available.
+blocked               | False | Room B202 is blocked.
+past start            | False | Start time must be in the future.
+duration 'abc'        | False | Duration must be a whole number of minutes.
+duration True (bool)  | True  | Room C303 is available.
+bookings unchanged: True
